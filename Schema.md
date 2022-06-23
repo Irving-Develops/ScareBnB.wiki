@@ -27,6 +27,8 @@
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 
+* userId references User Table
+
 ## Bookings Table
 
 | column name | data type | details               |
@@ -38,6 +40,9 @@
 | endDate     | datetime  | not null, unique      |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+
+* spotId references Spots Table
+* userId references Users Table
 
 ## Reviews Table
 
@@ -51,6 +56,9 @@
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 
+* spotId references Spots Table
+* userId references Users Table
+
 ## Images Table
 
 | column name | data type | details               |
@@ -61,3 +69,4 @@
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 
+* spotId references Spots Table
