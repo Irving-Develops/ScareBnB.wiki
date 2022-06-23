@@ -42,3 +42,5 @@ store = {
     }
 }
 ```
+notes:
+-when querying spot, include reviews, include images -when the user logs in, hydrate bookings slice of state for that user -an efficient way to add a review for example, would be to create the review in the database, json the created review to redux, and then just add that one review to the store by repreading the old state at the upper level and the nested levels, and then adding the the new review in the normalized data
