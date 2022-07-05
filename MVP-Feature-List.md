@@ -13,11 +13,4 @@
 ## 2. Bookings
 * logged in users can create a booking
 * logged in users can view their booking date
-* logged in users can edit or cancel booking before a specific date 
 * all users will be able to view available booking dates
-
-## 3. Reviews
-* logged in users can create a review for a spot
-* logged in users can edit or delete their reviews
-* logged in users can view all their recent reviews
-* all users can view reviews on a specific spot
